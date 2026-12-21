@@ -1,0 +1,21 @@
+{
+  "timestamp_utc": "2026-12-21T17:00:00+00:00",
+  "host": "ubuntu-lab-target",
+  "os": "Linux-example",
+  "target_dir": "/tmp/canary_lab",
+  "baseline_file_count": 5,
+  "current_file_count": 5,
+  "diff": {
+    "added": [],
+    "removed": [],
+    "modified": [
+      "sample_doc_1.txt",
+      "sample_doc_2.txt",
+      "sample_doc_3.txt"
+    ],
+    "suspicious_mass_change_alert": true
+  },
+  "correlated_log_events": [
+    "sshd: Failed password for invalid user from 192.168.56.10"
+  ]
+}
